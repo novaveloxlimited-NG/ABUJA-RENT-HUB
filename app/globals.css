@@ -24,3 +24,27 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ── Global form text: make all inputs/textareas crisp and readable ── */
+input,
+textarea,
+select {
+  color: #111111 !important;
+  font-weight: 500;
+}
+
+/* Placeholder text: dark enough to read clearly, but still distinct */
+input::placeholder,
+textarea::placeholder {
+  color: #6b7280 !important;
+  opacity: 1 !important;
+}
+
+/* Auto-fill override: browsers sometimes turn autofill yellow+faint */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #111111 !important;
+  box-shadow: 0 0 0 1000px white inset !important;
+}
+
